@@ -21,7 +21,7 @@ const userRouter = require("./routers/user.js");
 const profileRouter = require("./routers/profile.js");
 
 const app = express();
-const PORT = 8080;
+const PORT = process.env.PORT || 8080;
 const DB_URL = process.env.ATLASDB_URL;
 
 // ------------------- MIDDLEWARE -------------------
