@@ -13,11 +13,11 @@ An Airbnb-inspired full-stack vacation-rental web application. Users can sign up
 <!-- Replace these with your own screenshots (save images in a /screenshots folder) -->
 | Home page with category filters | Listing details with map |
 |---|---|
-| ![Home](screenshots/home.png) | ![Listing](screenshots/listing.png) |
+| ![Home](img/home.png) | ![Listing](img/listing.png) |
 
 | Create listing | Reviews |
 |---|---|
-| ![Create](screenshots/create.png) | ![Reviews](screenshots/reviews.png) |
+| ![Create](img/create.png) | ![Create](img/create2.png) |
 
 ---
 
