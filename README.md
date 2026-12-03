@@ -15,7 +15,7 @@ An Airbnb-inspired full-stack vacation-rental web application. Users can sign up
 |---|---|
 | ![Home](img/homepage.png) | ![Listing](img/Listing.png) |
 
-| Create listing | Reviews |
+| Create listing | Create|
 |---|---|
 | ![Create](img/create.png) | ![Create](img/create2.png) |
 
