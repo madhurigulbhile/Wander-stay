@@ -1,8 +1,8 @@
-# Airbnb Clone
+# Wander Stay
 
-A full-stack vacation-rental web application inspired by Airbnb. Users can sign up, list their own properties with photos and a map location, browse listings by category, search by place, and leave star-rated reviews.
+An Airbnb-inspired full-stack vacation-rental web application. Users can sign up, list their own properties with photos and a map location, browse listings by category, search by place, and leave star-rated reviews.
 
-**Live demo:** https://airbnb-clone-cfb7.onrender.com
+**Live demo:** https://wander-stay-3i11.onrender.com
 
 > The app is hosted on a free Render instance, so the first load after a period of inactivity can take 30–50 seconds.
 
@@ -54,7 +54,7 @@ A full-stack vacation-rental web application inspired by Airbnb. Users can sign 
 ## Project Structure
 
 ```
-MAJOR_PROJECT/
+wander-stay/
 ├── controllers/     # Route logic for listings, reviews, users
 ├── init/            # Sample data scripts
 ├── models/          # Mongoose schemas (Listing, Review, User)
@@ -76,8 +76,8 @@ MAJOR_PROJECT/
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/madhurigulbhile/MAJOR_PROJECT.git
-   cd MAJOR_PROJECT
+   git clone https://github.com/madhurigulbhile/wander-stay.git
+   cd wander-stay
    ```
 
 2. Install dependencies
